@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-Hi guy's - I'm a passionate graphic designer and frontend development student with broad experience in digital- and print design, always exploring new creative challenges.
+I'm a passionate graphic designer and frontend development student with broad experience in digital- and print design, always exploring new creative challenges.
 
 - 🔭 I’m currently working on expanding my skills through new creative challenges and side projects.
 - 🌱 I’m currently learning JavaScript and building small projects to strengthen my skills.
